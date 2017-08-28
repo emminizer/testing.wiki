@@ -12,3 +12,10 @@ Create [another] link.
 Create [AnotherLink].
 
 Create [A third link].
+
+[Go to another](../another)
+
+[[Abc][another]]  [[another][Bca]]
+
+
+
