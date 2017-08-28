@@ -15,7 +15,7 @@ Create [A third link].
 
 [Go to another](../another)
 
-[[Abc][another]]  [[another][Bca]]
+[[Abc|another]]  [[another|Bca]]
 
 
 
